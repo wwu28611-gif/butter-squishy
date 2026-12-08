@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- plate -->
+    <path android:fillColor="#F7EFDF" android:pathData="M18,72 a36,10 0 1,0 72,0 a36,10 0 1,0 -72,0z" />
+    <!-- butter block side -->
+    <path android:fillColor="#E8C440" android:pathData="M30,50 L78,50 L78,70 Q54,76 30,70 Z" />
+    <!-- butter block top -->
+    <path android:fillColor="#F4D960" android:pathData="M30,50 L40,38 L86,38 L78,50 Z" />
+    <path android:fillColor="#E0BC36" android:pathData="M78,50 L86,38 L86,58 L78,70 Z" />
+    <!-- salt -->
+    <path android:fillColor="#FFFFFF" android:pathData="M48,42 h3 v3 h-3z M60,44 h3 v3 h-3z M70,41 h3 v3 h-3z" />
+    <!-- face -->
+    <path android:fillColor="#2B1F1A" android:pathData="M44,59 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0z M60,59 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0z" />
+    <path android:strokeColor="#2B1F1A" android:strokeWidth="1.8" android:pathData="M51,63 Q54.5,66 58,63" />
+</vector>
